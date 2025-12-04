@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Qué es la música?</title>
+
+    <style>
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #0d0b1e, #1a103a, #2e1c5f);
+            color: white;
+            animation: fadeInPage 0.8s ease-out;
+            padding-bottom: 60px;
+        }
+
+        @keyframes fadeInPage {
+            from { opacity: 0.3; }
+            to { opacity: 1; }
+        }
+
+        header {
+            background: #7a38c5;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0 0 18px #a675ff;
+            border-bottom: 2px solid #cfa8ff;
+            border-radius: 0 0 15px 15px;
+            animation: fadeUp 0.9s ease;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 34px;
+            text-shadow: 0 0 10px #d3b1ff;
+        }
+
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .contenido {
+            width: 85%;
+            max-width: 900px;
+            margin: 40px auto;
+            background: rgba(255,255,255,0.07);
+            backdrop-filter: blur(6px);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 0 18px #6b48d6;
+            animation: fadeUp 1s ease;
+        }
+
+        .contenido h2 {
+            text-align: center;
+            text-shadow: 0 0 10px #b58aff;
+        }
+
+        .contenido p {
+            font-size: 18px;
+            line-height: 1.6;
+        }
+
+        .imagen-centro img {
+            width: 300px;
+            border-radius: 10px;
+            box-shadow: 0 0 20px #a578ff;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .imagen-centro img:hover {
+            transform: scale(1.07);
+            box-shadow: 0 0 25px #d3b7ff;
+        }
+
+        .imagen-centro {
+            text-align: center;
+            margin-top: 20px;
+            margin-bottom: 25px;
+        }
+        .boton-regresar {
+            display: block;
+            width: 260px;
+            margin: 0 auto;
+            padding: 15px 30px;
+            font-size: 18px;
+            border-radius: 12px;
+            background-color: #70e5f5;
+            color: white;
+            border: none;
+            cursor: pointer;
+            font-weight: bold;
+            text-align: center;
+            text-decoration: none;
+
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .boton-regresar:hover {
+            transform: translateY(-4px) scale(1.05);
+            box-shadow: 0 0 20px #9befff;
+        }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>¿Qué es la música?</h1>
+</header>
+
+<div class="contenido">
+
+    <p>
+        Las definiciones de música parten desde el seno de las culturas, y su significado cambia según factores 
+        psicológicos, sociales, culturales e históricos. Por esto, existen múltiples y diversas definiciones 
+        válidas sobre qué es la música, aunque ninguna puede considerarse absoluta o perfecta.
+    </p>
+
+    <p>
+        Una definición amplia la describe como <b>sonoridad organizada</b>, es decir, sonidos estructurados de manera 
+        perceptible y coherente. Esta idea toma en cuenta la forma en que los seres humanos procesan y aprenden los 
+        patrones sonoros.
+    </p>
+
+    <p>
+        Edgard Varèse la definió como <b>sonido organizado</b>, y la Enciclopedia Británica señala que cada cultura 
+        restringe los sonidos que considera musicales. John Blacking añadió que la música es 
+        <b>sonido organizado humanamente</b>.
+    </p>
+
+    <p>
+        Hoy en día se suele considerar que la música tiene tres atributos esenciales: utiliza sonidos, es un producto 
+        humano y tiene una función principalmente estética (aunque este punto es discutible, ya que la música también cumple 
+        funciones sociales, comerciales, rituales y más).
+    </p>
+
+    <p>
+        Muchos teóricos coinciden en que la música requiere una estructura: melodía, armonía y organización temporal. 
+        Johann Wolfgang von Goethe comparó esta organización con la arquitectura, llamándola metafóricamente 
+        <b>“música congelada”</b>.
+    </p>
+
+    <div class="imagen-centro">
+        <img src="ssss.jpg" alt="Imagen sobre música">
+    </div>
+
+    <a href="index.html" class="boton-regresar">Regresar al inicio</a>
+
+</div>
+
+</body>
+</html>

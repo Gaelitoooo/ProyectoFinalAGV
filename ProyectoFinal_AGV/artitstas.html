@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Artistas</title>
+    <link rel="stylesheet" href="estilos.css">
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #0d0b1e, #1a103a, #2e1c5f);
+            font-family: "Arial", sans-serif;
+            color: #fff;
+            margin: 0;
+            padding: 0;
+        }
+
+        /* Animación removida para evitar pantalla gris */            to { opacity: 1; }
+        }
+
+        header {
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px;
+            text-align: center;
+            backdrop-filter: blur(5px);
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.2);
+            animation: slideDown 1.2s ease;
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-40px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+        }
+        nav ul li a {
+            text-decoration: none;
+            color: #fff;
+            font-size: 18px;
+            transition: 0.3s;
+        }
+        nav ul li a:hover {
+            color: #ffcc00;
+            transform: scale(1.1);
+        }
+
+        table {
+            width: 90%;
+            margin: 30px auto;
+            border-collapse: collapse;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(255, 255, 255, 0.1);
+            animation: zoomIn 1s ease;
+        }
+
+        @keyframes zoomIn {
+            from { transform: scale(0.8); opacity: 0; }
+            to { transform: scale(1); opacity: 1; }
+        }
+
+        th {
+            background-color: #6a0dad; 
+            color: #ffffff;              
+            padding: 12px;
+            text-align: left;
+            font-size: 20px;
+            letter-spacing: 1px;
+        }
+
+        td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #444;
+        }
+
+        tr:nth-child(even) { background-color: #1a103a; }
+        tr:nth-child(odd) { background-color: #120a2a; }
+
+        tr:hover {
+            background-color: #3a1a6f;
+            transition: 0.3s;
+            transform: scale(1.01);
+        }
+
+        table a {
+            color: #9d5cff;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+        table a:hover {
+            color: #c7a4ff;
+            text-shadow: 0 0 10px #7b4bff;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>Artistas Famosos</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li><a href="artitstas.html">Artistas</a></li>
+            <li><a href="canciones.html">Canciones</a></li>
+            <li><a href="galeria.html">Galería</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section>
+    <table>
+        <thead>
+            <tr>
+                <th>Artista</th>
+                <th>Género</th>
+                <th>País</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Jos%C3%A9_Jos%C3%A9">Jose Jose</a></td><td>Pop/Regional Mexicano</td><td>Mexico</td></tr>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Maluma">MalumaBaby</a></td><td>Reggaeton</td><td>Colombia</td></tr>
+            <tr><td><a href="https://www.saps.com.mx/biografias/t3r-elemento-biografia.html">Kris Navas</a></td><td>Regional Mexicana</td><td>Estados Unidos</td></tr>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Vicente_Fern%C3%A1ndez">Vicente Fernández</a></td><td>Regional Mexicana</td><td>México</td></tr>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Selena">Selena Quintanilla</a></td><td>Cumbia</td><td>Estados Unidos</td></tr>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Sebasti%C3%A1n_Yatra">Sebastián Yatra</a></td><td>Pop</td><td>Colombia</td></tr>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Junior_H">Junior H</a></td><td>Corridos Tumbados</td><td>Mexico</td></tr>
+            <tr><td><a href="https://en.wikipedia.org/wiki/Drake_(musician)">Drake</a></td><td>Trap</td><td>Estados Unidos</td></tr>
+            <tr><td><a href="https://en.wikipedia.org/wiki/Billie_Eilish">Billie Elish</a></td><td>Pop</td><td>Estados Unidos</td></tr>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Marco_Antonio_Sol%C3%ADs">Marco Antonio Solis</a></td><td>Regional Mexicano</td><td>Mexico</td></tr>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Anuel_AA">Anuel AA</a></td><td>Trap Y Reggaeton</td><td>Puerto Rico</td></tr>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Paulo_Londra">Paulo Londra</a></td><td>Pop</td><td>Argentina</td></tr>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Tito_Double_P">Tito Doble P</a></td><td>Regional Mexicana</td><td>México</td></tr>
+            <tr><td><a href="https://en.wikipedia.org/wiki/Iv%C3%A1n_Cornejo">Ivan Cornejo</a></td><td>Regional Mexicano</td><td>Mexico/Estados Unidos</td></tr>
+            <tr><td><a href="yusak.html">Yusak</a></td><td>Hip-Hop Mexicano</td><td>Mexico</td></tr>
+            <tr><td><a href="https://es.wikipedia.org/wiki/Bad_Bunny">Bad Bunny</a></td><td>Trap Y Reggaeton</td><td>Puerto Rico</td></tr>
+        </tbody>
+    </table>
+</section>
+
+<script src="aplicacion.js"></script>
+</body>
+</html>
+
+
